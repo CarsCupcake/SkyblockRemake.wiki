@@ -1,8 +1,8 @@
-> Commands
-/item
-/gm
-/stats
-/startboss
-> Features
-Basic Featurs
-Bossfights
+>> Commands
+> /item
+> /gm
+> /stats
+> /startboss
+>> Features
+> Basic Featurs
+> Bossfights
